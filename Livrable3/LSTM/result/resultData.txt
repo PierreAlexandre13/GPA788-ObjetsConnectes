@@ -1,0 +1,37 @@
+
+
+1er modulation : 
+Epoch 00050: val_loss did not improve from 0.22971
+Valider le réseau...
+MAE globale: 2.054 (4.66% de la valeur moyenne validation_Y à 44.111)
+<Durée d'exécution : 21.3 secondes>
+
+
+
+sans modulation : 
+Epoch 00050: val_loss did not improve from 0.08935
+Valider le réseau...
+MAE globale: 1.039 (2.38% de la valeur moyenne validation_Y à 43.713)
+<Durée d'exécution : 17.5 secondes>
+
+
+2eme modulation : 
+Epoch 00050: val_loss did not improve from 0.13595
+Valider le réseau...
+MAE globale: 0.747 (1.84% de la valeur moyenne validation_Y à 40.632)
+<Durée d'exécution : 50.1 secondes>
+
+
+3 couches : 
+Epoch 00050: val_loss did not improve from 0.05121
+Valider le réseau...
+MAE globale: 0.548 (1.35% de la valeur moyenne validation_Y à 40.632)
+<Durée d'exécution : 33.0 secondes>
+
+
+batch 64 : 
+Epoch 00050: val_loss did not improve from 0.05153
+Valider le réseau...
+MAE globale: 0.558 (1.37% de la valeur moyenne validation_Y à 40.632)
+<Durée d'exécution : 39.4 secondes>
+Fermer la fenêtre du graphique pour terminer...
